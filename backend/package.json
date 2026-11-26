@@ -1,0 +1,11 @@
+{
+  "name": "sipio-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend FastAPI & WebSocket MQTT Bridge for SiPIO",
+  "scripts": {
+    "start": "py -m uvicorn main:app --port 8000",
+    "dev": "py -m uvicorn main:app --reload --port 8000",
+    "dev:node": "node --watch src/server.js"
+  }
+}
